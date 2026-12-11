@@ -11,3 +11,4 @@ Format: date | what I decided or what went wrong | why / how I fixed it
 - Windows default encoding (cp1252) failed to read the UTF-8 JSON with curly quotes. Fixed with explicit encoding="utf-8" on every open().
 - Earlier I assumed 48 definitions; the actual count in the PDF is 47. Verified by the code, not by memory.
 - Result: 153 chunks (107 sections, Section 2 expanded to 47), median 501 chars, max 8100.
+- Longest chunks (S38 8100 chars, S2(47) 6761) are genuinely long content, not split errors. Kept as is (within BGE-M3's 8192-token limit). Revisit only if dev retrieval fails on them.
