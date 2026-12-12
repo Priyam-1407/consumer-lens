@@ -1,0 +1,23 @@
+{"id":"q01","q":"What is the time limit for filing a consumer complaint?","gold":[69],"type":"answerable","split":"dev"}
+{"id":"q02","q":"What orders can the District Commission pass if my complaint is proved?","gold":[39],"type":"answerable","split":"dev"}
+{"id":"q03","q":"shopkeeper ne MRP se zyada paisa liya, kya complaint kar sakta hu?","gold":[2],"type":"hinglish","split":"dev"}
+{"id":"q04","q":"Which commission hears complaints, depending on the value of the goods?","gold":[34,47,58],"type":"multi_section","split":"dev"}
+{"id":"q05","q":"What is the punishment for a misleading advertisement?","gold":[89],"type":"answerable","split":"holdout"}
+{"id":"q06","q":"How do I get my money back from a flight cancellation under DGCA rules?","gold":[],"type":"out_of_scope","split":"holdout"}
+{"id":"q07","q":"Agar main personal use ke liye goods ya service kharidta hoon, to kya main consumer hoon?","gold":[2],"gold_clauses":["2(7)"],"type":"hinglish","split":"dev"}
+{"id":"q08","q":"What is a defect in goods and a deficiency in service?","gold":[2],"gold_clauses":["2(10)","2(11)"],"type":"answerable","split":"dev"}
+{"id":"q09","q":"What is the penalty for driving without a license under the Motor Vehicles Act?","gold":[],"type":"out_of_scope","split":"dev"}
+{"id":"q10","q":"Can I complain against an e-commerce seller/platform for a defective product?","gold":[2,35],"gold_clauses":["2(16)"],"type":"multi_section","split":"dev"}
+{"id":"q11","q":"Misleading advertisement ke against complaint kar sakta hoon?","gold":[2,21],"gold_clauses":["2(28)","2(47)"],"type":"hinglish","split":"dev"}
+{"id":"q12","q":"Who can be held liable for a defective product: manufacturer, seller, or service provider?","gold":[84,85,86],"type":"multi_section","split":"dev"}
+{"id":"q13","q":"Mental agony, inconvenience aur case ke kharch ka compensation mil sakta hai?","gold":[39],"type":"hinglish","split":"dev"}
+{"id":"q14","q":"Can a manufacturer or endorser be penalized for false claims in an advertisement?","gold":[21,89],"type":"multi_section","split":"dev"}
+{"id":"q15","q":"How do I file an FIR for theft at my local police station?","gold":[],"type":"out_of_scope","split":"dev"}
+{"id":"q16","q":"Kya medical aur healthcare services is Act mein cover hoti hain?","gold":[2],"gold_clauses":["2(42)"],"type":"hinglish","split":"holdout"}
+{"id":"q17","q":"If the seller refuses refund or replacement, what remedy do I have?","gold":[35,39],"type":"multi_section","split":"holdout"}
+{"id":"q18","q":"Can I file the consumer complaint online or electronically?","gold":[35],"type":"answerable","split":"dev"}
+{"id":"q19","q":"Unfair trade practice ya unfair contract ke liye complaint kar sakta hoon?","gold":[2],"gold_clauses":["2(46)","2(47)"],"type":"hinglish","split":"holdout"}
+{"id":"q20","q":"What happens if the opposite party does not reply or appear in court?","gold":[38],"type":"answerable","split":"dev"}
+{"id":"q21","q":"Product liability kya hai aur mujhe kya prove karna hoga?","gold":[2,83,84,85,86],"gold_clauses":["2(34)"],"type":"hinglish","split":"dev"}
+{"id":"q22","q":"Can I appeal if I am unhappy with the District Commission's order?","gold":[41],"type":"answerable","split":"holdout"}
+{"id":"q23","q":"How can I apply for a new Aadhaar card or update my address?","gold":[],"type":"out_of_scope","split":"holdout"}

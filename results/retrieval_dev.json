@@ -1,0 +1,106 @@
+{
+ "A0": {
+  "answerable": {
+   "n": 5,
+   "hit@5": 1.0,
+   "recall@5": 1.0,
+   "MRR": 0.9
+  },
+  "ALL": {
+   "n": 14,
+   "hit@5": 0.857,
+   "recall@5": 0.843,
+   "MRR": 0.738
+  },
+  "hinglish": {
+   "n": 5,
+   "hit@5": 0.6,
+   "recall@5": 0.56,
+   "MRR": 0.6
+  },
+  "multi_section": {
+   "n": 4,
+   "hit@5": 1.0,
+   "recall@5": 1.0,
+   "MRR": 0.708
+  }
+ },
+ "A1": {
+  "answerable": {
+   "n": 5,
+   "hit@5": 1.0,
+   "recall@5": 1.0,
+   "MRR": 0.9
+  },
+  "ALL": {
+   "n": 14,
+   "hit@5": 0.929,
+   "recall@5": 0.929,
+   "MRR": 0.81
+  },
+  "hinglish": {
+   "n": 5,
+   "hit@5": 0.8,
+   "recall@5": 0.8,
+   "MRR": 0.7
+  },
+  "multi_section": {
+   "n": 4,
+   "hit@5": 1.0,
+   "recall@5": 1.0,
+   "MRR": 0.833
+  }
+ },
+ "A2": {
+  "answerable": {
+   "n": 5,
+   "hit@5": 1.0,
+   "recall@5": 1.0,
+   "MRR": 0.9
+  },
+  "ALL": {
+   "n": 14,
+   "hit@5": 0.929,
+   "recall@5": 0.914,
+   "MRR": 0.774
+  },
+  "hinglish": {
+   "n": 5,
+   "hit@5": 0.8,
+   "recall@5": 0.76,
+   "MRR": 0.7
+  },
+  "multi_section": {
+   "n": 4,
+   "hit@5": 1.0,
+   "recall@5": 1.0,
+   "MRR": 0.708
+  }
+ },
+ "A3": {
+  "answerable": {
+   "n": 5,
+   "hit@5": 1.0,
+   "recall@5": 1.0,
+   "MRR": 0.9
+  },
+  "ALL": {
+   "n": 14,
+   "hit@5": 1.0,
+   "recall@5": 0.926,
+   "MRR": 0.788
+  },
+  "hinglish": {
+   "n": 5,
+   "hit@5": 1.0,
+   "recall@5": 0.96,
+   "MRR": 0.767
+  },
+  "multi_section": {
+   "n": 4,
+   "hit@5": 1.0,
+   "recall@5": 0.792,
+   "MRR": 0.675
+  }
+ }
+}
