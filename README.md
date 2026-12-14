@@ -1,6 +1,3 @@
-# ConsumerLens
-
-**Citation-grounded answers from India's Consumer Protection Act, 2019, with support for English and Hinglish queries.**
 ---
 title: ConsumerLens
 emoji: 🔍
@@ -10,7 +7,9 @@ sdk: docker
 app_port: 7860
 pinned: false
 ---
+# ConsumerLens
 
+**Citation-grounded answers from India's Consumer Protection Act, 2019, with support for English and Hinglish queries.**
 ConsumerLens is a Retrieval-Augmented Generation (RAG) system that finds the relevant sections of the
 Consumer Protection Act, 2019 (India), answers in plain language with section-level citations, and
 refuses to answer when the Act does not contain the information.
