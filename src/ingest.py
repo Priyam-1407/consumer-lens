@@ -1,105 +1,89 @@
-"""PDF -> sections -> chunks.json (sub-clause) and chunks_A0.json (whole sections)."""
-import re, json, sys
-import pymupdf
+"""Grounded answers with Gemini: query rewrite, refusal, citation filter."""
+import os, re, json, time
+from dotenv import load_dotenv
+from google import genai
+from google.genai import types
 
-PDF = "data/consumer_protection_act_2019.pdf"
+load_dotenv()
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")   # check current name in AI Studio
+THRESHOLD = 0.40   # low pre-filter only; real refusal is done by the LLM
+REFUSAL = ("This is not covered in the Consumer Protection Act, 2019 text I have. "
+           "Please consult a lawyer or your local Consumer Commission.")
 
-# Real heading: "106. Power to Remove Difficulties.—If any ..."
-# Title may wrap onto a 2nd line; the TOC has no ".—", so it never matches.
-SEC_RE = re.compile(
-    r'^[ \t]*(\d{1,3})\.[ \t]+([^\n—–]{2,200}(?:\n[^\n—–]{1,150})?)\.[ \t]*[—–]',
-    re.M)
-# Definition clause: "(6) “complaint” means"
-DEF_RE = re.compile(r'^[ \t]*\((\d{1,2})\)[ \t]+[“"]([^”"]+)[”"]', re.M)
+REWRITE_SYSTEM = (
+    "Rewrite the user's consumer question (it may be Hinglish or informal) as a short "
+    "English search query using formal terms from India's Consumer Protection Act, 2019, "
+    "such as: defect, deficiency in service, unfair trade practice, refund, replacement, "
+    "compensation, District Commission, complaint, limitation period, product liability, "
+    "misleading advertisement, spurious goods. Output ONLY the query. Do not answer the "
+    "question and do not add facts.")
 
+SYSTEM = """You answer questions ONLY using the numbered excerpts of the Consumer Protection Act, 2019 provided.
+Rules:
+1. Use ONLY the excerpts. Never use outside legal knowledge.
+2. Every claim must be followed by its section, like [Section 39].
+3. If the excerpts do not contain the answer, set "refused": true.
+4. If the excerpts answer only part of the question, answer that part and say in "missing" what the excerpts do not cover.
+5. Reply in the user's language style (English or Hinglish), in simple words.
+6. This is information from the Act, not legal advice.
+Return JSON: {"answer": str, "citations": [section numbers as integers], "refused": bool, "missing": str}"""
 
-def extract_text(pdf_path):
-    doc = pymupdf.open(pdf_path)
-    pages = []
-    for p in doc:
-        t = p.get_text()
-        # drop bare page-number lines like "39"
-        t = re.sub(r'^[ \t]*\d{1,3}[ \t]*$', '', t, flags=re.M)
-        pages.append(t)
-    avg = sum(len(p) for p in pages) / max(len(pages), 1)
-    print(f"pages={len(pages)} avg_chars/page={avg:.0f}")
-    if avg < 200:
-        sys.exit("No text layer -> scanned PDF. Needs OCR.")
-    return "\n".join(pages)
+_client = None
+def _get_client():
+    global _client
+    if _client is None:
+        _client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+    return _client
 
+def _call(contents, system, json_mode=False):
+    cfg = dict(system_instruction=system, temperature=0)
+    if json_mode:
+        cfg["response_mime_type"] = "application/json"
+    for attempt in range(3):
+        try:
+            resp = _get_client().models.generate_content(
+                model=MODEL, contents=contents,
+                config=types.GenerateContentConfig(**cfg))
+            return resp.text or ""
+        except Exception:
+            if attempt == 2:
+                raise
+            time.sleep(2 * (attempt + 1))
 
-def clean(s):
-    return re.sub(r'\s+', ' ', s).strip()
+def rewrite_query(q):
+    try:
+        return _call(q, REWRITE_SYSTEM).strip() or q
+    except Exception:
+        return q
 
+def _to_int(s):
+    m = re.search(r"\d+", str(s))
+    return int(m.group()) if m else None
 
-def split_sections(text):
-    """Accept heading n only if it is exactly previous+1 (blocks stray matches)."""
-    matches, expected = [], 1
-    for m in SEC_RE.finditer(text):
-        if int(m.group(1)) == expected:
-            matches.append(m)
-            expected += 1
-    print("sections found:", len(matches), "(expected 107)")
-    secs = []
-    for i, m in enumerate(matches):
-        end = matches[i + 1].start() if i + 1 < len(matches) else len(text)
-        raw = text[m.start():end]
-        secs.append({"section": int(m.group(1)),
-                     "title": clean(m.group(2)),
-                     "raw": raw,            # keep line breaks (needed for Section 2)
-                     "text": clean(raw)})
-    return secs
+def _refusal(retrieved=None, rewritten=None):
+    return {"answer": REFUSAL, "citations": [], "refused": True, "missing": "",
+            "retrieved": retrieved or [], "rewritten_query": rewritten}
 
+def answer(question, retriever, k=6, rewrite=True):
+    _, top = retriever.search(question, k=1)       # top similarity on the ORIGINAL question
+    if top < THRESHOLD:
+        return _refusal()
 
-def split_definitions(raw):
-    ms, expected = [], 1
-    for m in DEF_RE.finditer(raw):
-        if int(m.group(1)) == expected:
-            ms.append(m)
-            expected += 1
-    print("definition clauses found in Section 2:", len(ms))
-    out = []
-    for i, m in enumerate(ms):
-        end = ms[i + 1].start() if i + 1 < len(ms) else len(raw)
-        out.append({"clause": int(m.group(1)), "term": m.group(2).strip(),
-                    "text": clean(raw[m.start():end])})
-    return out
+    rewritten = rewrite_query(question) if rewrite else None
+    search_q = f"{question} {rewritten}" if rewritten else question
+    results, _ = retriever.search(search_q, k=k)
+    retrieved = sorted({c["section"] for c, _ in results})
 
+    ctx = "\n\n".join(f"[Section {c['section']}] {c['header']}\n{c['text']}" for c, _ in results)
+    raw = _call(f"EXCERPTS:\n{ctx}\n\nQUESTION: {question}", SYSTEM, json_mode=True)
+    try:
+        out = json.loads(raw)
+    except json.JSONDecodeError:
+        return _refusal(retrieved, rewritten)
 
-def build():
-    text = extract_text(PDF)
-    secs = split_sections(text)
-
-    # A0: whole sections only
-    a0 = [{"id": f"S{s['section']}", "section": s["section"], "title": s["title"],
-           "clause_term": None, "header": f"Section {s['section']} {s['title']}",
-           "text": s["text"], "kind": "section"} for s in secs]
-
-    # A1/A2: Section 2 split into definition clauses
-    chunks = []
-    for s in secs:
-        if s["section"] == 2:
-            for d in split_definitions(s["raw"]):
-                chunks.append({
-                    "id": f"S2({d['clause']})", "section": 2, "title": "Definitions",
-                    "clause_term": d["term"],
-                    "header": f"Section 2({d['clause']}) Definitions - \"{d['term']}\"",
-                    "text": d["text"], "kind": "subclause"})
-        else:
-            chunks.append({
-                "id": f"S{s['section']}", "section": s["section"], "title": s["title"],
-                "clause_term": None, "header": f"Section {s['section']} {s['title']}",
-                "text": s["text"], "kind": "section"})
-
-    json.dump(chunks, open("data/chunks.json", "w", encoding="utf-8"),
-              ensure_ascii=False, indent=1)
-    json.dump(a0, open("data/chunks_A0.json", "w", encoding="utf-8"),
-              ensure_ascii=False, indent=1)
-
-    lens = sorted(len(c["text"]) for c in chunks)
-    print(f"chunks.json: {len(chunks)} chunks | A0: {len(a0)} chunks")
-    print(f"chars min={lens[0]} median={lens[len(lens)//2]} max={lens[-1]}")
-
-
-if __name__ == "__main__":
-    build()
+    cites = sorted({x for x in map(_to_int, out.get("citations", [])) if x in retrieved})
+    if out.get("refused") or not cites:             # no valid source -> no answer
+        return _refusal(retrieved, rewritten)
+    return {"answer": out.get("answer", ""), "citations": cites, "refused": False,
+            "missing": out.get("missing", ""), "retrieved": retrieved,
+            "rewritten_query": rewritten}

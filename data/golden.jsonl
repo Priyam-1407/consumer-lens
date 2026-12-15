@@ -21,3 +21,18 @@
 {"id":"q21","q":"Product liability kya hai aur mujhe kya prove karna hoga?","gold":[2,83,84,85,86],"gold_clauses":["2(34)"],"type":"hinglish","split":"dev"}
 {"id":"q22","q":"Can I appeal if I am unhappy with the District Commission's order?","gold":[41],"type":"answerable","split":"holdout"}
 {"id":"q23","q":"How can I apply for a new Aadhaar card or update my address?","gold":[],"type":"out_of_scope","split":"holdout"}
+{"id":"q24","q":"Mobile par GST kitna lgta hai?","gold":[],"type":"out_of_scope","split":"dev"}
+{"id":"q25","q":"Landlord security deposit wapas nhi kar raha hai, kya krun?","gold":[],"type":"out_of_scope","split":"dev"}
+{"id":"q26","q":"Bank ne EMI loan badha di, ab kya krun?","gold":[],"type":"out_of_scope","split":"holdout"}
+{"id":"q27","q":"Rent agreement kaise banwaun?","gold":[],"type":"out_of_scope","split":"dev"}
+{"id":"q28","q":"Mera PAN card kho gaya, duplicate kaise milega?","gold":[],"type":"out_of_scope","split":"dev"}
+{"id":"q29","q":"Dukaan wale ne customer ko jaanbujhkar expired samaan bech diya, ab customer kya kar sakta hai?","gold":[2,39],"type":"vocab_mismatch","split":"dev"}
+{"id":"q30","q":"Mujhe shop se nakli product mila, ab main kya kar sakta hoon?","gold":[2,39,91],"gold_clauses":["2(28)","2(43)"],"type":"vocab_mismatch","split":"dev"}
+{"id":"q31","q":"Hotel ne room ka advance le liya par room nahi diya, ab main kya kar sakta hoon?","gold":[2,39],"gold_clauses":["2(11)"],"type":"vocab_mismatch","split":"holdout"}
+{"id":"q32","q":"Company ne warranty ke under product repair karne se mana kar diya, ab main kya kar sakta hoon?","gold":[2,39],"gold_clauses":["2(11)","2(47)"],"type":"vocab_mismatch","split":"holdout"}
+{"id":"q33","q":"Online order mein alag product deliver hua, ab main kya kar sakta hoon?","gold":[2,39],"gold_clauses":["2(47)"],"type":"vocab_mismatch","split":"dev"}
+{"id":"q34","q":"Shopkeeper ne product ki quality ke baare mein galat information di aur mujhe mislead kiya, ab main kya kar sakta hoon?","gold":[2,21,39],"gold_clauses":["2(47)"],"type":"vocab_mismatch","split":"dev"}
+{"id":"q35","q":"Online payment karne ke baad bhi seller ne mera order deliver nahi kiya, ab main kya kar sakta hoon?","gold":[2,39],"gold_clauses":["2(11)","2(47)"],"type":"vocab_mismatch","split":"dev"}
+{"id":"q36","q":"Lawyer ki fees kitni hogi?","gold":[35],"type":"partial","split":"holdout"}
+
+

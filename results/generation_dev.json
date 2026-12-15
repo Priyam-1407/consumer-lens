@@ -1,0 +1,426 @@
+[
+ {
+  "id": "q01",
+  "type": "answerable",
+  "q": "What is the time limit for filing a consumer complaint?",
+  "gold": [
+   69
+  ],
+  "refused": false,
+  "citations": [
+   69
+  ],
+  "answer": "A consumer complaint must be filed within two years from the date the cause of action arose, otherwise it will not be admitted (unless condoned for sufficient cause).",
+  "missing": "",
+  "faithful": true,
+  "unsupported": []
+ },
+ {
+  "id": "q02",
+  "type": "answerable",
+  "q": "What orders can the District Commission pass if my complaint is proved?",
+  "gold": [
+   39
+  ],
+  "refused": false,
+  "citations": [
+   39
+  ],
+  "answer": "If the District Commission is satisfied that the complaint is proved, it can order any of the following: (a) remove the defect from the goods; (b) replace the goods with new, defect‑free ones of similar description; (c) refund the price or charges paid, with interest as decided; (d) award compensation for loss or injury (including punitive damages where appropriate); (e) award compensation in a product‑liability action; (f) remove defects in goods or deficiencies in services; (g) stop the unfair or restrictive trade practice and prohibit its repetition; (h) prohibit offering hazardous or unsafe goods for sale; (i) withdraw hazardous goods from sale; (j) cease manufacture of hazardous goods and stop offering hazardous services; (k) pay a sum for loss suffered by a large group of consumers (minimum 25% of the value of the defective goods or services); (l) issue a corrective advertisement at the opposite party’s cost; (m) provide for adequate costs to the parties; and (n) order a cease‑and‑desist of any misleading advertisement.",
+  "missing": "",
+  "faithful": true,
+  "unsupported": []
+ },
+ {
+  "id": "q03",
+  "type": "hinglish",
+  "q": "shopkeeper ne MRP se zyada paisa liya, kya complaint kar sakta hu?",
+  "gold": [
+   2
+  ],
+  "refused": false,
+  "citations": [
+   2,
+   35
+  ],
+  "answer": "Haan, aap complaint kar sakte ho. Section 2(6)(iv) ke mutabik, jab koi trader MRP ya kanooni price se zyada charge karta hai, to wo complaint ka ek ground hai. Aise complaint ko aap District Commission mein Section 35 ke hisaab se file kar sakte ho (electronically bhi ho sakta hai).",
+  "missing": "",
+  "faithful": true,
+  "unsupported": []
+ },
+ {
+  "id": "q04",
+  "type": "multi_section",
+  "q": "Which commission hears complaints, depending on the value of the goods?",
+  "gold": [
+   34,
+   47,
+   58
+  ],
+  "refused": false,
+  "citations": [
+   34,
+   47,
+   58
+  ],
+  "answer": "A District Commission hears complaints where the value of the goods or services is up to ₹1 crore; a State Commission hears complaints where the value is more than ₹1 crore but not more than ₹10 crore; and a National Commission hears complaints where the value exceeds ₹10 crore.",
+  "missing": "",
+  "faithful": true,
+  "unsupported": []
+ },
+ {
+  "id": "q07",
+  "type": "hinglish",
+  "q": "Agar main personal use ke liye goods ya service kharidta hoon, to kya main consumer hoon?",
+  "gold": [
+   2
+  ],
+  "refused": false,
+  "citations": [
+   2
+  ],
+  "answer": "Haan, agar aap koi goods ya service personal use ke liye kharidte ya hire karte hain (aur resale ya commercial purpose ke liye nahi), to aapko Consumer Protection Act, 2019 ke tahat \"consumer\" maana jaata hai. Section 2(7) ke mutabiq consumer wo vyakti hota hai jo goods ya services ko consideration ke saath kharidta/avail karta hai aur commercial purpose ke alawa hota hai; commercial purpose mein self‑employment ke liye khud ke liye use karna shamil nahi hai (explanation).",
+  "missing": "",
+  "faithful": true,
+  "unsupported": []
+ },
+ {
+  "id": "q08",
+  "type": "answerable",
+  "q": "What is a defect in goods and a deficiency in service?",
+  "gold": [
+   2
+  ],
+  "refused": true,
+  "citations": [],
+  "answer": "This is not covered in the Consumer Protection Act, 2019 text I have. Please consult a lawyer or your local Consumer Commission.",
+  "missing": ""
+ },
+ {
+  "id": "q09",
+  "type": "out_of_scope",
+  "q": "What is the penalty for driving without a license under the Motor Vehicles Act?",
+  "gold": [],
+  "refused": true,
+  "citations": [],
+  "answer": "This is not covered in the Consumer Protection Act, 2019 text I have. Please consult a lawyer or your local Consumer Commission.",
+  "missing": ""
+ },
+ {
+  "id": "q10",
+  "type": "multi_section",
+  "q": "Can I complain against an e-commerce seller/platform for a defective product?",
+  "gold": [
+   2,
+   35
+  ],
+  "refused": false,
+  "citations": [
+   2,
+   82,
+   83,
+   87
+  ],
+  "answer": "Yes. Under the Consumer Protection Act you can bring a product‑liability action against the e‑commerce seller (or platform) for a defective product. Section 83 says a complaint may be made against a product seller, and Section 82 confirms that the chapter applies to claims against a product seller. The definition of a complaint (Section 2(6)(vii)) also includes a claim for product‑liability against the seller. The only limitation is the exception in Section 87(1): you cannot sue the seller if the product was mis‑used, altered or modified at the time of harm.",
+  "missing": "",
+  "faithful": false,
+  "unsupported": [
+   "e‑commerce seller (or platform)"
+  ]
+ },
+ {
+  "id": "q11",
+  "type": "hinglish",
+  "q": "Misleading advertisement ke against complaint kar sakta hoon?",
+  "gold": [
+   2,
+   21
+  ],
+  "refused": false,
+  "citations": [
+   2,
+   17,
+   18
+  ],
+  "answer": "Haan, aap misleading advertisement ke khilaf complaint kar sakte hain. Section 17 ke mutabik aap apni complaint likhit ya electronic mode mein District Collector, Commissioner ya Central Authority ko bhej sakte hain. Section 2(28) mein \"misleading advertisement\" ki paribhasha di gayi hai, aur Section 18 Central Authority ko aise advertisements ko rokne aur unke khilaf karwai karne ka adhikar deta hai.",
+  "missing": "",
+  "faithful": true,
+  "unsupported": []
+ },
+ {
+  "id": "q12",
+  "type": "multi_section",
+  "q": "Who can be held liable for a defective product: manufacturer, seller, or service provider?",
+  "gold": [
+   84,
+   85,
+   86
+  ],
+  "refused": false,
+  "citations": [
+   83,
+   84,
+   85
+  ],
+  "answer": "All three can be held liable. A product liability action can be brought against the manufacturer, the seller or the service provider. The manufacturer is liable for defects in manufacturing, design, specifications, warranty or lack of instructions (Section 84). The service provider is liable for faulty service, negligence, lack of warnings or non‑conformity with warranty (Section 85). The seller can also be sued under the same product‑liability action (Section 83).",
+  "missing": "",
+  "faithful": true,
+  "unsupported": []
+ },
+ {
+  "id": "q13",
+  "type": "hinglish",
+  "q": "Mental agony, inconvenience aur case ke kharch ka compensation mil sakta hai?",
+  "gold": [
+   39
+  ],
+  "refused": false,
+  "citations": [
+   2,
+   39
+  ],
+  "answer": "Haan, Consumer Protection Act ke tahat mental agony ya emotional distress ko ‘harm’ maana jaata hai (Section 2(22)). District Commission ke findings ke mutabiq, consumer ko uss harm ke liye compensation mil sakta hai, aur saath hi case ke kharch (adequate costs) bhi award kiye ja sakte hain (Section 39).",
+  "missing": "",
+  "faithful": true,
+  "unsupported": []
+ },
+ {
+  "id": "q14",
+  "type": "multi_section",
+  "q": "Can a manufacturer or endorser be penalized for false claims in an advertisement?",
+  "gold": [
+   21,
+   89
+  ],
+  "refused": false,
+  "citations": [
+   2,
+   21,
+   89
+  ],
+  "answer": "Yes. Under the Act a false or misleading advertisement can attract penalties on the manufacturer or the endorser. Section 21 lets the Central Authority order the ad to be stopped or changed and impose a fine (up to ₹10 lakh, ₹50 lakh for repeat offences) or even bar the endorser from future endorsements. Section 89 also provides for imprisonment (up to 2 years, 5 years for repeat) and a fine (up to ₹10 lakh, ₹50 lakh for repeat). The definition of a “misleading advertisement” is in Section 2(28).",
+  "missing": "",
+  "faithful": false,
+  "unsupported": [
+   "bar the endorser from future endorsements"
+  ]
+ },
+ {
+  "id": "q15",
+  "type": "out_of_scope",
+  "q": "How do I file an FIR for theft at my local police station?",
+  "gold": [],
+  "refused": true,
+  "citations": [],
+  "answer": "This is not covered in the Consumer Protection Act, 2019 text I have. Please consult a lawyer or your local Consumer Commission.",
+  "missing": ""
+ },
+ {
+  "id": "q18",
+  "type": "answerable",
+  "q": "Can I file the consumer complaint online or electronically?",
+  "gold": [
+   35
+  ],
+  "refused": false,
+  "citations": [
+   35
+  ],
+  "answer": "Yes. Under Section 35 of the Act a complaint can be filed with the District Commission electronically (online) in the manner prescribed, and the fee can also be paid electronically.",
+  "missing": "",
+  "faithful": true,
+  "unsupported": []
+ },
+ {
+  "id": "q20",
+  "type": "answerable",
+  "q": "What happens if the opposite party does not reply or appear in court?",
+  "gold": [
+   38
+  ],
+  "refused": false,
+  "citations": [
+   38,
+   39
+  ],
+  "answer": "If the opposite party does not give a reply or appear, the District Commission may move ahead without him.  Under Section 38(2)(b) the Commission proceeds to settle the dispute as laid down in clauses (c)‑(g) when the opposite party omits or fails to represent his case within the time fixed.  Further, Section 38(3)(b)(ii) allows the Commission to decide the case ex parte on the basis of the complainant’s evidence if the opposite party does not act within the prescribed period.  After such a proceeding the Commission can issue orders such as replacement, refund, compensation, etc., under Section 39.",
+  "missing": "",
+  "faithful": true,
+  "unsupported": []
+ },
+ {
+  "id": "q21",
+  "type": "hinglish",
+  "q": "Product liability kya hai aur mujhe kya prove karna hoga?",
+  "gold": [
+   2,
+   83,
+   84,
+   85,
+   86
+  ],
+  "refused": false,
+  "citations": [
+   2,
+   84
+  ],
+  "answer": "Product liability ka matlab hai ki product manufacturer ya seller ko us defective product se consumer ko hone wale nuksan ke liye compensation dene ki zimmedari hoti hai. Ye definition Section 2(34) mein di gayi hai. Agar aap case file karna chahte hain to aapko ek “product liability action” (Section 35) dakhil karna padega. Is action mein aapko yeh sab prove karna hoga ki product mein koi defect tha – jaise manufacturing defect, design defect, specification se hatna, express warranty ka na milna, ya sahi istemal ke liye zaroori instructions/ warnings ki kami (Section 84(1)). Saath hi yeh bhi dikhana hoga ki wahi defect aapko hua nuksan ka kaaran bana.",
+  "missing": "",
+  "faithful": true,
+  "unsupported": []
+ },
+ {
+  "id": "q24",
+  "type": "out_of_scope",
+  "q": "Mobile par GST kitna lgta hai?",
+  "gold": [],
+  "refused": true,
+  "citations": [],
+  "answer": "This is not covered in the Consumer Protection Act, 2019 text I have. Please consult a lawyer or your local Consumer Commission.",
+  "missing": ""
+ },
+ {
+  "id": "q25",
+  "type": "out_of_scope",
+  "q": "Landlord security deposit wapas nhi kar raha hai, kya krun?",
+  "gold": [],
+  "refused": true,
+  "citations": [],
+  "answer": "This is not covered in the Consumer Protection Act, 2019 text I have. Please consult a lawyer or your local Consumer Commission.",
+  "missing": ""
+ },
+ {
+  "id": "q27",
+  "type": "out_of_scope",
+  "q": "Rent agreement kaise banwaun?",
+  "gold": [],
+  "refused": true,
+  "citations": [],
+  "answer": "This is not covered in the Consumer Protection Act, 2019 text I have. Please consult a lawyer or your local Consumer Commission.",
+  "missing": ""
+ },
+ {
+  "id": "q28",
+  "type": "out_of_scope",
+  "q": "Mera PAN card kho gaya, duplicate kaise milega?",
+  "gold": [],
+  "refused": true,
+  "citations": [],
+  "answer": "This is not covered in the Consumer Protection Act, 2019 text I have. Please consult a lawyer or your local Consumer Commission.",
+  "missing": ""
+ },
+ {
+  "id": "q29",
+  "type": "vocab_mismatch",
+  "q": "Dukaan wale ne customer ko jaanbujhkar expired samaan bech diya, ab customer kya kar sakta hai?",
+  "gold": [
+   2,
+   39
+  ],
+  "refused": false,
+  "citations": [
+   2,
+   35,
+   38,
+   39,
+   91
+  ],
+  "answer": "Customer ko pehle ek likhit complaint file karni chahiye District Commission ke paas. Consumer ya koi recognised consumer association complaint daal sakta hai (Section 35). Complaint mein uss expired (hazardous) samaan ka zikr karega jo jaan‑bujhkar becha gaya tha – aise goods ko Section 2(6)(v) ke “hazardous to life and safety” ke roop mein shamil kiya ja sakta hai. \n\nComplaint file hone ke baad District Commission Section 38 ke tahat usse admit karega, opposite party ko apna jawab dene ka notice bhejega, aur zaroorat padne par sample ko laboratory mein test karwayega. \n\nAgar Commission ko lagta hai ki goods defective ya hazardous hain, to Section 39 ke anusar wo opposite party ko:\n- defective goods ko theek karne ya naya saman dene, ya\n- price wapas karne (refund) ke saath interest, ya\n- nuksan ya chot ke liye compensation dene, ya\n- hazardous goods ko market se hataane, ya\n- punitive damages dene, \nka order de sakta hai. \n\nAgar expired goods se consumer ko chot ya maut tak ho jati hai, to Section 91 ke tehat us vyakti (jo goods banata, bechta ya import karta hai) ko injury ya death ke liye saja mil sakti hai, lekin yeh tabhi lagu hota hai jab chot ya maut hoti hai. \n\nIs tarah, customer complaint file karke refund, replacement, ya compensation jaise relief le sakta hai, aur agar chot hoti hai to criminal punishment bhi ho sakti hai.",
+  "missing": "Excerpts do not contain a specific provision that labels knowingly sold expired goods as ‘spurious’ or gives a distinct penalty solely for selling expired items without injury; only the general hazardous‑goods and spurious‑goods provisions apply.",
+  "faithful": false,
+  "unsupported": [
+   "Expired goods qualify as ‘hazardous to life and safety’ under Section 2(6)(v)",
+   "Section 91 punishment applies to sellers of expired goods causing injury or death",
+   "Criminal punishment can be imposed for injury from expired goods"
+  ]
+ },
+ {
+  "id": "q30",
+  "type": "vocab_mismatch",
+  "q": "Mujhe shop se nakli product mila, ab main kya kar sakta hoon?",
+  "gold": [
+   2,
+   39,
+   91
+  ],
+  "refused": false,
+  "citations": [
+   35,
+   38,
+   39,
+   91
+  ],
+  "answer": "Aapko sabse pehle District Commission ke paas complaint file karni chahiye. Consumer khud, koi recognised consumer association ya bahut saare consumers milke (agar zaroorat ho) complaint daal sakte hain (Section 35). Complaint file karne ke baad Commission usko admit karega, opposite party ko notice dega aur zaroori test ke liye sample ko laboratory mein bhejega (Section 38). Agar Commission ko pata chale ki product nakli (spurious) hai, to wo opposite party ko defect hataane, naya product dene, paise wapas karne, ya nuksan‑ka‑muawza dene ka order de sakta hai (Section 39). Saath hi, nakli ya spurious goods ka manufacturing, sale ya distribution karne wale ko Section 91 ke tahat saja mil sakti hai – jismein chhoti chot ke liye ek saal tak ki jail aur fine, ya gambhir chot/death ke liye zyada saza di ja sakti hai.",
+  "missing": "",
+  "faithful": false,
+  "unsupported": [
+   "Commission can order removal, replacement, refund or compensation specifically when it finds the product is spurious"
+  ]
+ },
+ {
+  "id": "q33",
+  "type": "vocab_mismatch",
+  "q": "Online order mein alag product deliver hua, ab main kya kar sakta hoon?",
+  "gold": [
+   2,
+   39
+  ],
+  "refused": false,
+  "citations": [
+   2,
+   86
+  ],
+  "answer": "Aap likhit complaint file kar sakte hain jisme aap batayen ki online order mein aapko jo product milna tha, uski jagah alag product aaya. Section 2(6) ke mutabik aisi complaint ko “goods bought … suffer from one or more defects” ke roop mein maana ja sakta hai, aur aapko refund, replacement ya anya relief milne ka adhikar ho sakta hai. Agar seller ne product ko assemble, inspect ya proper instructions dene mein laaparwahi ki hai, to Section 86 ke tahat seller ko product liability action mein liable maana ja sakta hai.",
+  "missing": "Excerpts do not detail the exact procedural steps (like filing with consumer forum, time limits, required forms) for lodging the complaint.",
+  "faithful": false,
+  "unsupported": [
+   "Complaint about receiving a different product is classified as “goods bought … suffer from one or more defects” under Section 2(6)",
+   "Right to refund, replacement or other relief is provided by the Act"
+  ]
+ },
+ {
+  "id": "q34",
+  "type": "vocab_mismatch",
+  "q": "Shopkeeper ne product ki quality ke baare mein galat information di aur mujhe mislead kiya, ab main kya kar sakta hoon?",
+  "gold": [
+   2,
+   21,
+   39
+  ],
+  "refused": false,
+  "citations": [
+   2,
+   16,
+   17,
+   21,
+   39,
+   89
+  ],
+  "answer": "Shopkeeper ne product ki quality ke baare mein galat jaankari dekar aapko mislead kiya, to aap in steps ko follow kar sakte hain:\n1. **Complaint file karein** – aap apni shikayat likhit ya electronic roop mein District Collector, regional Commissioner ya Central Authority ko bhej sakte hain (Section 17).\n2. **Authority ki jaanch** – District Collector aapki complaint ya Central Authority ke reference par us vyakti ke khilaf jaanch shuru kar sakta hai (Section 16).\n3. **District Commission ka faisla** – Agar District Commission ko lagta hai ki product mein galat pradarshan ya unfair trade practice hua hai, to wo shopkeeper ko defect hatane, naya product dene, paise wapas karne, ya compensation dene ka adesh de sakta hai, saath hi galat vigyapan ko band karne ya sudharne (corrective advertisement) ka bhi nirdesh de sakta hai (Section 39).\n4. **Central Authority ke adhikar** – Central Authority galat ya misleading advertisement ko rokne, modify karne, ya penalty lagane ka order de sakti hai, aur zarurat padne par endorser ko ek saal tak endorsement karne se bhi rok sakti hai (Section 21).\n5. **Punishment** – Manufacturer ya service provider jo galat advertisement karta hai, uspar do saal tak ki saja aur 10 lakh tak ka jurmana lag sakta hai; repeat offence par ye saja 5 saal tak aur 50 lakh tak badh sakti hai (Section 89).\nIs tarah aap apne consumer rights ko protect kar sakte hain aur shopkeeper ke khilaf appropriate action le sakte hain.",
+  "missing": "",
+  "faithful": true,
+  "unsupported": []
+ },
+ {
+  "id": "q35",
+  "type": "vocab_mismatch",
+  "q": "Online payment karne ke baad bhi seller ne mera order deliver nahi kiya, ab main kya kar sakta hoon?",
+  "gold": [
+   2,
+   39
+  ],
+  "refused": false,
+  "citations": [
+   2,
+   35,
+   38,
+   39
+  ],
+  "answer": "Aap ek consumer ke roop mein apni complaint file kar sakte hain. Section 2(6) ke mutabik aapka complaint online payment ke baad order deliver na hone ko ‘unfair trade practice’ ya ‘deficiency’ ke roop mein daakhil kar sakta hai. Aap is complaint ko District Commission (Consumer Forum) ke paas Section 35 ke anusar file kar sakte hain – chahe aap khud, koi recognised consumer association, ya bahut saare consumers ki taraf se ho, aur yeh electronic tareeke se bhi ho sakta hai. Complaint file karte waqt prescribed fee bhi deni hogi. District Commission complaint ko admit karne ke baad Section 38 ke tahat opposite party ko apna jawab dene ko kahega, aur zaroorat padne par maal ka sample test karwaya ja sakta hai. Agar Commission ko lagta hai ki goods defective hain ya service deficient hai, to Section 39 ke tahat aapko price wapas milne, interest ke saath, ya compensation milne ka adhikar ho sakta hai, ya seller ko order diya ja sakta hai ki wo aapka paisa wapas kare.",
+  "missing": "",
+  "faithful": false,
+  "unsupported": [
+   "Complaint for non‑delivery after online payment can be filed as ‘unfair trade practice’ or ‘deficiency’ under Section 2(6)"
+  ]
+ }
+]

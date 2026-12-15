@@ -2,9 +2,9 @@ pymupdf
 sentence-transformers
 rank-bm25
 numpy
-google-genai
+groq
+python-dotenv
 fastapi
 uvicorn
 pytest
 httpx
-python-dotenv
