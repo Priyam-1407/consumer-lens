@@ -3,8 +3,9 @@ title: ConsumerLens
 emoji: 🔍
 colorFrom: indigo
 colorTo: yellow
-sdk: docker
-app_port: 7860
+sdk: gradio
+python_version: 3.12.12
+app_file: app.py
 pinned: false
 ---
 # ConsumerLens
